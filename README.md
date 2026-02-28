@@ -4,20 +4,22 @@ I bridge the gap between rigorous mathematical theory and cutting-edge AI. I spe
 
 ### 🔭 What I Do:
 - 🔢 **Mathematical Modeling:** Applying strong analytical foundations to optimize LLM performance and data structures.
+- 🗄️ **Data Engineering:** Preprocessing and structuring complex datasets for optimal LLM retrieval.
 - 🧠 **LLM Orchestration:** Deep production experience with **LangChain** and **LlamaIndex**.
 - 📂 **Advanced RAG:** Building sophisticated document retrieval systems and complex **GraphRAG** architectures.
 - 🤖 **Agentic Workflows:** Designing autonomous and multi-agent systems.
 - 💬 **Conversational AI:** Developing high-end **Telegram** and **Discord** bots with seamless neural network integration.
 - 🐍 **Backend:** Writing clean, scalable, and efficient **Python** code.
-
 ---
 
 ### 🛠 Tech Stack:
 
 ![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-005571?style=for-the-badge&logo=googlecloud&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge&logo=llama&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-ff4000?style=for-the-badge&logo=qdrant&logoColor=white)
 ![Aiogram](https://img.shields.io/badge/Aiogram-blueviolet?style=for-the-badge&logo=telegram)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
