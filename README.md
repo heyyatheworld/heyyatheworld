@@ -17,7 +17,6 @@ I bridge the gap between rigorous mathematical theory and cutting-edge AI. I spe
 ![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
-![Agents](https://img.shields.io/badge/Agentic%20Workflows-🤖-orange?style=for-the-badge)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-005571?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-ff4000?style=for-the-badge&logo=qdrant&logoColor=white)
 ![Aiogram](https://img.shields.io/badge/Aiogram-blueviolet?style=for-the-badge&logo=telegram)
