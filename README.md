@@ -1,4 +1,35 @@
-## Hi there 👋
+# Hi there! I'm a Mathematician & AI Engineer 🤖🧮
+
+I bridge the gap between rigorous mathematical theory and cutting-edge AI. I specialize in building intelligent systems that can "think," extract deep knowledge from complex data, and interact with users in real-time.
+
+### 🔭 What I Do:
+- 🔢 **Mathematical Modeling:** Applying strong analytical foundations to optimize LLM performance and data structures.
+- 🧠 **LLM Orchestration:** Deep production experience with **LangChain** and **LlamaIndex**.
+- 📂 **Advanced RAG:** Building sophisticated document retrieval systems and complex **GraphRAG** architectures.
+- 🤖 **Agentic Workflows:** Designing autonomous and multi-agent systems.
+- 💬 **Conversational AI:** Developing high-end **Telegram** and **Discord** bots with seamless neural network integration.
+- 🐍 **Backend:** Writing clean, scalable, and efficient **Python** code.
+
+---
+
+### 🛠 Tech Stack:
+
+![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![Agents](https://img.shields.io/badge/Agentic%20Workflows-🤖-orange?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-005571?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-ff4000?style=for-the-badge&logo=qdrant&logoColor=white)
+![Aiogram](https://img.shields.io/badge/Aiogram-blueviolet?style=for-the-badge&logo=telegram)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+### ⚡ Quick Q&A:
+- **Math or Magic?** Math is the only magic that actually works.
+- **GraphRAG or Classic RAG?** Always go for Graphs—topology matters!
+- **Favorite Tool:** Anything that makes the model hallucinate less.
+- **Let's Connect:** [Telegram](https://t.me/lee0x1f98)
 
 <!--
 **heyyatheworld/heyyatheworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
