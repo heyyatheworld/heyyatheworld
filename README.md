@@ -31,7 +31,7 @@ I bridge the gap between rigorous mathematical theory and cutting-edge AI. I spe
 - **Math or Magic?** Math is the only magic that actually works.
 - **GraphRAG or Classic RAG?** Always go for Graphs—topology matters!
 - **Favorite Tool:** Anything that makes the model hallucinate less.
-- **Let's Connect:** [Telegram](https://t.me/lee0x1f98)
+- **Let's Connect:** [Telegram](https://t.me/heyyatheworld)
 
 <!--
 **heyyatheworld/heyyatheworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
