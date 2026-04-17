@@ -22,7 +22,7 @@ I bridge the gap between rigorous mathematical theory and cutting-edge AI. I spe
 <img src="https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge&logo=llama&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/Qdrant-ff4000?style=for-the-badge&logo=qdrant&logoColor=white" height="28" />
 <img src="https://img.shields.io/badge/Aiogram-blueviolet?style=for-the-badge&logo=telegram" height="28" />
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" height="28" />
+
 </p>
 
 ---
@@ -34,6 +34,7 @@ I bridge the gap between rigorous mathematical theory and cutting-edge AI. I spe
 - **Let's Connect:** [Telegram](https://t.me/heyyatheworld)
 
 <!--
+<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" height="28" />
 **heyyatheworld/heyyatheworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
